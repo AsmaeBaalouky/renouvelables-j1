@@ -135,7 +135,7 @@ def probe() -> tuple[str | None, date, list[str]]:
         if best and best[1] <= days[0]:
             break  # impossible de faire mieux que le tout début
     if best is None:
-        raise SystemExit("Aucune prévision de la veille trouvée. Vérifie la connexion à l'API Open-Meteo, puis relance le script.")
+        raise SystemExit("Aucune prévision de la veille trouvée. Vérifie la connexion, puis relance.")
     model, start, variables = best
     start = date(start.year, start.month, 1)
     print(f"   -> modèle retenu : {model or 'auto'}, à partir du {start}, variables : {', '.join(variables)}")
