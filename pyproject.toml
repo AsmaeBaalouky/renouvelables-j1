@@ -1,0 +1,20 @@
+[project]
+name = "renouvelables-j1"
+version = "1.0.0"
+description = "Prévision J+1 de la production éolienne et solaire française (données réelles RTE + Open-Meteo)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::UserWarning", "ignore::DeprecationWarning", "ignore::FutureWarning"]
+
+[tool.ruff]
+line-length = 125
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["B905", "SIM108"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/enr/report.py" = ["E501"]   # gabarit Markdown du rapport

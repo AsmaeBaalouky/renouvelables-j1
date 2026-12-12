@@ -1,0 +1,105 @@
+{
+  "summary": {
+    "eco2mix_def_rows": 93500,
+    "eco2mix_def_empty_rows": 46751,
+    "eco2mix_tr_rows": 9216,
+    "eco2mix_tr_empty_rows": 91,
+    "duplicate_timestamps": 6,
+    "duplicate_conflicts": 2,
+    "duplicate_conflicts_over_15pct": 0,
+    "negative_values": 0,
+    "missing_hours": 3,
+    "interpolated_hours": 3,
+    "first_hour": "2024-01-01 01:00:00+00:00",
+    "last_hour": "2026-12-05 01:00:00+00:00",
+    "meteo_rows": 328272,
+    "meteo_points": 14,
+    "meteo_duplicates": 0,
+    "meteo_missing_values": 0,
+    "meteo_negative_values": 0,
+    "meteo_cloud_out_of_range": 0,
+    "dataset_hours": 23448,
+    "dataset_start": "2024-04-01 00:00:00+00:00",
+    "dataset_end": "2026-12-03 23:00:00+00:00"
+  },
+  "checks": [
+    {
+      "check": "Lignes en double (changement d'heure)",
+      "severity": "warn",
+      "rows": 6,
+      "passed": false
+    },
+    {
+      "check": "Doublons aux valeurs diff\u00e9rentes (remplac\u00e9s par leur moyenne)",
+      "severity": "warn",
+      "rows": 2,
+      "passed": false
+    },
+    {
+      "check": "Doublons dont l'\u00e9cart d\u00e9passe 15 %",
+      "severity": "error",
+      "rows": 0,
+      "passed": true
+    },
+    {
+      "check": "Heures manquantes avant traitement",
+      "severity": "warn",
+      "rows": 3,
+      "passed": false
+    },
+    {
+      "check": "Heures encore manquantes apr\u00e8s interpolation",
+      "severity": "error",
+      "rows": 0,
+      "passed": true
+    },
+    {
+      "check": "Valeurs de production n\u00e9gatives",
+      "severity": "error",
+      "rows": 0,
+      "passed": true
+    },
+    {
+      "check": "Index horaire non unique",
+      "severity": "error",
+      "rows": 0,
+      "passed": true
+    },
+    {
+      "check": "Trous dans la s\u00e9rie horaire",
+      "severity": "error",
+      "rows": 0,
+      "passed": true
+    },
+    {
+      "check": "M\u00e9t\u00e9o : doublons point \u00d7 heure",
+      "severity": "error",
+      "rows": 0,
+      "passed": true
+    },
+    {
+      "check": "M\u00e9t\u00e9o : valeurs manquantes",
+      "severity": "warn",
+      "rows": 0,
+      "passed": true
+    },
+    {
+      "check": "M\u00e9t\u00e9o : vitesses ou rayonnements n\u00e9gatifs",
+      "severity": "error",
+      "rows": 0,
+      "passed": true
+    },
+    {
+      "check": "M\u00e9t\u00e9o : couverture nuageuse hors [0, 100]",
+      "severity": "error",
+      "rows": 0,
+      "passed": true
+    },
+    {
+      "check": "Solaire > 0 en pleine nuit (rayonnement pr\u00e9vu nul partout)",
+      "severity": "warn",
+      "rows": 22,
+      "passed": false
+    }
+  ]
+}

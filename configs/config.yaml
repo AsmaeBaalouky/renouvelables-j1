@@ -1,0 +1,21 @@
+# Prévision J+1 de la production éolienne et solaire française — configuration unique.
+
+paths:
+  raw_dir: data/raw              # les 3 fichiers produits par scripts/recuperer_donnees.py
+  processed: data/processed/dataset.parquet
+  models_dir: models
+  reports_dir: reports
+
+forecast:
+  issue_hour_utc: 10             # la prévision pour J+1 est émise le jour J à 10:00 UTC (avant le marché de 12:00)
+  targets: [eolien, solaire]
+
+split:                           # découpage chronologique (dates de livraison, UTC)
+  train_end: "2025-09-30"
+  valid_end: "2026-03-31"        # validation : choix du nombre d'arbres ; ensuite réentraînement train + valid
+  # test : du 2026-04-01 à la fin des données — regardé une seule fois
+
+business:
+  imbalance_cost_eur_per_mwh: 10.0   # HYPOTHÈSE (ordre de grandeur) : coût d'écart d'un MWh mal prévu
+
+seed: 42

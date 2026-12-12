@@ -1,0 +1,194 @@
+{
+  "metrics": {
+    "eolien": {
+      "persistence": {
+        "mae_mw": 3159.4,
+        "rmse_mw": 4194.9,
+        "bias_mw": 40.2,
+        "nmae_pct": 15.76
+      },
+      "climatology": {
+        "mae_mw": 2784.5,
+        "rmse_mw": 3595.2,
+        "bias_mw": 264.4,
+        "nmae_pct": 13.89
+      },
+      "p50": {
+        "mae_mw": 770.4,
+        "rmse_mw": 1074.0,
+        "bias_mw": -132.0,
+        "nmae_pct": 3.84
+      },
+      "p50_observed_weather": {
+        "mae_mw": 682.8,
+        "rmse_mw": 953.7,
+        "bias_mw": -113.4,
+        "nmae_pct": 3.41
+      },
+      "p50_no_capacity": {
+        "mae_mw": 799.5,
+        "rmse_mw": 1114.9,
+        "bias_mw": -289.4,
+        "nmae_pct": 3.99
+      },
+      "skill_vs_best_reference_pct": 72.3,
+      "interval_p10_p90": {
+        "coverage_raw_pct": 66.7,
+        "coverage_pct": 86.9,
+        "conformal_margin_pct_capacity": 2.35,
+        "mean_width_mw": 2958.0
+      },
+      "yearly_error_cost_meur": {
+        "persistence": 276.8,
+        "climatology": 243.9,
+        "p50": 67.5
+      },
+      "n_trees_p50": 1750,
+      "test_period": [
+        "2026-04-01",
+        "2026-12-03"
+      ],
+      "mean_capacity_test_mw": 20046.0
+    },
+    "solaire": {
+      "persistence": {
+        "mae_mw": 1068.1,
+        "rmse_mw": 2173.0,
+        "bias_mw": 20.8,
+        "nmae_pct": 4.37
+      },
+      "climatology": {
+        "mae_mw": 1053.5,
+        "rmse_mw": 1889.1,
+        "bias_mw": -162.9,
+        "nmae_pct": 4.31
+      },
+      "p50": {
+        "mae_mw": 582.7,
+        "rmse_mw": 1149.0,
+        "bias_mw": 191.1,
+        "nmae_pct": 2.38
+      },
+      "p50_observed_weather": {
+        "mae_mw": 574.5,
+        "rmse_mw": 1140.5,
+        "bias_mw": 213.8,
+        "nmae_pct": 2.35
+      },
+      "p50_no_capacity": {
+        "mae_mw": 831.1,
+        "rmse_mw": 1540.1,
+        "bias_mw": -682.9,
+        "nmae_pct": 3.4
+      },
+      "skill_vs_best_reference_pct": 44.7,
+      "interval_p10_p90": {
+        "coverage_raw_pct": 76.5,
+        "coverage_pct": 80.8,
+        "conformal_margin_pct_capacity": 0.0,
+        "mean_width_mw": 1474.0
+      },
+      "yearly_error_cost_meur": {
+        "persistence": 93.6,
+        "climatology": 92.3,
+        "p50": 51.0
+      },
+      "n_trees_p50": 522,
+      "test_period": [
+        "2026-04-01",
+        "2026-12-03"
+      ],
+      "mean_capacity_test_mw": 24445.0
+    }
+  },
+  "importance": {
+    "eolien": {
+      "by_variable": {
+        "wind_speed_100m": 0.3827,
+        "agg_wind_speed_100m": 0.1593,
+        "wind_gusts_10m": 0.0918,
+        "wind_direction_100m": 0.0735,
+        "temperature_2m": 0.0596,
+        "agg_wind_power_index": 0.0557,
+        "wind_speed_10m": 0.0347,
+        "doy_cos": 0.0293,
+        "shortwave_radiation": 0.0254,
+        "diffuse_radiation": 0.0185,
+        "cloud_cover": 0.0167,
+        "direct_normal_irradiance": 0.0119,
+        "solar_elevation": 0.0076,
+        "hour": 0.0065,
+        "capacity_proxy": 0.0052,
+        "doy_sin": 0.0046,
+        "agg_cloud": 0.0046,
+        "prod_at_issue": 0.0024,
+        "cf_at_issue": 0.0024,
+        "agg_temperature": 0.0022,
+        "agg_shortwave": 0.0021,
+        "cf_same_hour_d_minus_1": 0.0011,
+        "agg_direct": 0.001,
+        "prod_same_hour_d_minus_1": 0.0009
+      },
+      "by_location": {
+        "chalons": 0.2044,
+        "beauce": 0.125,
+        "saint_quentin": 0.1241,
+        "offshore_fecamp": 0.1076,
+        "poitiers": 0.1013,
+        "offshore_saint_nazaire": 0.0772,
+        "amiens": 0.0719,
+        "saint_brieuc": 0.0404,
+        "aix": 0.0322,
+        "valence": 0.0287,
+        "toulouse": 0.0227,
+        "montpellier": 0.0226,
+        "narbonne": 0.0214,
+        "landes": 0.0206
+      }
+    },
+    "solaire": {
+      "by_variable": {
+        "shortwave_radiation": 0.228,
+        "cf_same_hour_d_minus_1": 0.195,
+        "prod_same_hour_d_minus_1": 0.1589,
+        "agg_shortwave": 0.0852,
+        "diffuse_radiation": 0.0818,
+        "direct_normal_irradiance": 0.0652,
+        "hour": 0.0549,
+        "agg_direct": 0.0453,
+        "wind_direction_100m": 0.0149,
+        "temperature_2m": 0.0131,
+        "wind_speed_100m": 0.0094,
+        "wind_gusts_10m": 0.0079,
+        "doy_cos": 0.0077,
+        "cloud_cover": 0.0068,
+        "wind_speed_10m": 0.0067,
+        "capacity_proxy": 0.0059,
+        "doy_sin": 0.0034,
+        "prod_at_issue": 0.0031,
+        "agg_cloud": 0.0028,
+        "solar_elevation": 0.0019,
+        "cf_at_issue": 0.0016,
+        "agg_wind_speed_100m": 0.0004,
+        "agg_temperature": 0.0003,
+        "agg_wind_power_index": 0.0002
+      },
+      "by_location": {
+        "landes": 0.1996,
+        "offshore_saint_nazaire": 0.1681,
+        "toulouse": 0.1537,
+        "poitiers": 0.1107,
+        "valence": 0.0903,
+        "saint_brieuc": 0.0681,
+        "aix": 0.0548,
+        "chalons": 0.0329,
+        "montpellier": 0.0273,
+        "narbonne": 0.0255,
+        "saint_quentin": 0.0189,
+        "amiens": 0.0178,
+        "offshore_fecamp": 0.0178,
+        "beauce": 0.0144
+      }
+    }
+  }
+}
